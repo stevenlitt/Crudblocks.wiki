@@ -7,7 +7,7 @@ Crudblocks is a **MODULAR ROBOTIC DRUM SEQUENCING SYSTEM**.  It consists of thre
 The modules are connected by a single daisy chain of DIN-5 MIDI cables.  Each module has one input jack, and one output jack.  The chain begins with a power module, which takes a 5v input and a 12v input.  This module sends 5v down the daisy-chained line to power the Arduinos, and sends 12v down the line to power the drums (solenoids, motors, etc).  This takes 4 of the DIN-5's 5 pins. The last pin is used to send serial communication between all the devices.
 
 The brains of the various modules are Arduino based.  As in, each uses one ATMega328 chip, programmed on a normal Arduino board, then pulled off and stuck onto an "Arduino on a Breadboard" circuit on each module.  Eventually, each module will have a USB jack for directly programming the ATMega.
-
+<br /><br />
 Here are some photos of the three currently existing Arduino-based Crudblocks modules.
 
 <img src="http://www.crudlabs.org/images/wiki/8step.jpg">
@@ -18,7 +18,6 @@ Here are some photos of the three currently existing Arduino-based Crudblocks mo
 <br />_4x7 segment display + rotary encoder controller module_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/power.jpg">
 <br />_power module_<br /><br />
-
 ...
 <br /><br /><br />
 If you have any comments or questions please get in touch at **lab@crudlabs.org**.
