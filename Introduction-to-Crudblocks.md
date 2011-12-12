@@ -2,7 +2,7 @@ Welcome!
 
 **Crudblocks** is the exciting new project from **Crudlabs**.  It was conceived of and begun in late 2011.
 
-Crudblocks is a **MODULAR ROBOTIC DRUM SEQUENCING SYSTEM**.  It currently consists of three types of modules: sequencer modules, drum modules, and control modules.  By combining any number of modules, it can create a sequence of any length, can make use of an endless number of robotic drums to sequence, and can have enough "controls" (knobs, switches, rotary encoders, etc) to control lots of parameters for the sequencers (tempo, swing, etc) and the drums (pwm, attack/decay, etc).
+Crudblocks is a **MODULAR ROBOTIC DRUM SEQUENCING SYSTEM**.  It currently consists of three types of modules: sequencer modules, drum modules, and control modules.  By daisy chaining a number of modules, it can create a sequence of any length, can make use of an endless number of robotic drums to sequence, and can create enough "controls" (knobs, switches, rotary encoders, etc) to control lots of parameters for the sequencers (tempo, swing, etc) and the drums (pwm, attack/decay, etc).
 
 The modules are connected by a single daisy chain of DIN-5 MIDI cables.  Each module has one input jack, and one output jack.  The chain begins with a power module, which takes a 5v input and a 12v input.  This module sends 5v down the daisy-chained line to power the Arduinos, and sends 12v down the line to power the drums (solenoids, motors, etc).  This takes 4 of the DIN-5's 5 pins. The last pin is used to send Serial data between all the devices.
 
