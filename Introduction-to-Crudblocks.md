@@ -20,6 +20,8 @@ Here are some photos of the three currently existing Arduino-based Crudblocks mo
 <br />_power module_<br /><br />
 ...
 <br /><br />
-Several new modules, including some new and unique solenoid drums and electromechanical noisemakers, will be coming in the early 2012.
+Several new modules, including some new and unique solenoid drums and electromechanical noisemakers, will be coming in the first half of 2012.
+<br /><br />
+Printed Circuit Boards, and the Eagle files used to create them will also be posted here in the first half of 2012.
 <br /><br />
 If you have any comments or questions please get in touch at **lab@crudlabs.org**.
