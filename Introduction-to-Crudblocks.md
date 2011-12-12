@@ -11,12 +11,14 @@ The brains of the various modules are Arduino based.  As in, each uses one ATMeg
 Here are some photos of the three currently existing Arduino-based Crudblocks modules.
 
 <img src="http://www.crudlabs.org/images/wiki/8step.jpg">
-<br />8 step sequencer module<br />
+<br />_8 step sequencer module_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/solenoid.jpg">
-<br />solenoid drum module<br />
+<br />_solenoid drum module_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/sevenseg.jpg">
-<br />4x7 segment display + rotary encoder controller module<br />
+<br />_4x7 segment display + rotary encoder controller module_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/power.jpg">
-<br />power module<br />
+<br />_power module_<br /><br />
 
+...
+<br /><br /><br />
 If you have any comments or questions please get in touch at **lab@crudlabs.org**.
