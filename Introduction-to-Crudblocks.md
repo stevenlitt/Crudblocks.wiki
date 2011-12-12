@@ -2,9 +2,9 @@ Welcome!
 
 **Crudblocks** is the exciting new project from **Crudlabs**.
 
-Crudblocks is a **MODULAR ROBOTIC DRUM SEQUENCING SYSTEM**.  It currently consists of three types of modules: sequencer modules, solenoid drum modules, and control modules.  By daisy chaining a number of modules, it can create a sequence of any length, can make use of an endless number of robotic drums to sequence, and can add enough "controls" (knobs, switches, rotary encoders, etc) to control lots of parameters for the sequencers (tempo, swing, etc) and the drums (pwm, attack/decay, etc).
+Crudblocks is a **MODULAR ROBOTIC DRUM SEQUENCING SYSTEM**.  It is currently based around of three types of intelligent modules: sequencer modules, solenoid drum modules, and control modules.  By daisy chaining a number of modules, it can create a sequence of any length, can make use of an endless number of robotic drums to sequence, and can add enough "controls" (knobs, switches, rotary encoders, etc) to control lots of parameters for the sequencers (tempo, swing, etc) and the drums (pwm, attack/decay, etc).
 
-The modules are connected by a single daisy chain of DIN-5 MIDI cables.  Each module has one input jack, and one output jack.  The chain begins with a power module, which takes a 5v input and a 12v input.  This module sends 5v down the daisy-chained line to power the Arduinos, and sends 12v down the line to power the drums (solenoids, motors, etc).  This takes 4 of the DIN-5's 5 pins. The last pin is used to send and receive serial communication between modules.
+Each module has one input jack, and one output jack, and the modules are connected by a single daisy chain of DIN-5 MIDI cables.  The chain begins with a power module, which takes a 5v input and a 12v input.  This module sends 5v down the daisy-chained line to power the Arduinos, and sends 12v down the line to power the drums (solenoids, motors, etc).  This takes 4 of the DIN-5's 5 pins. The last pin is used to send and receive serial communication between modules.
 
 The brains of the various modules are Arduino based.  As in, each uses one ATMega328 chip, programmed on a normal Arduino board, then pulled off and stuck onto an "Arduino on a Breadboard" circuit on each module.  Eventually, each module will have a USB jack for directly programming the ATMega.
 <br /><br />
