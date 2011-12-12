@@ -1,6 +1,6 @@
 Welcome!
 
-Crudblocks is the exciting new project from Crudlabs.  It was conceived of and begun in late 2011.
+**Crudblocks** is the exciting new project from **Crudlabs**.  It was conceived of and begun in late 2011.
 
 Crudblocks is a MODULAR ROBOTIC DRUM SEQUENCING SYSTEM.  It currently consists of three types of modules: sequencer modules, drum modules, and control modules.  By combining any number of modules, it can create a sequence of any length, can make use of an endless number of robotic drums to sequence, and can have enough "controls" (knobs, switches, rotary encoders, etc) to control lots of parameters for the sequencers (tempo, swing, etc) and the drums (pwm, attack/decay, etc).
 
