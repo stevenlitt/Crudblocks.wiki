@@ -22,6 +22,6 @@ Here are some photos of the three currently existing Arduino-based Crudblocks mo
 <br /><br />
 Several new modules, including some new and unique solenoid drums and electromechanical noisemakers, will be coming in the first half of 2012.
 <br /><br />
-Printed Circuit Boards, and the Eagle files used to create them will also be posted here in the first half of 2012.
+Printed Circuit Boards for all modules, and the Eagle files used to create them, will also be posted here in the first half of 2012.
 <br /><br />
 If you have any comments or questions please get in touch at **lab@crudlabs.org**.
