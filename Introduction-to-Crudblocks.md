@@ -8,7 +8,7 @@ Each module has one input jack, and one output jack, and the modules are connect
 
 The brains of the various modules are Arduino based.  As in, each uses one ATMega328 chip, programmed on a normal Arduino board, then pulled off and stuck onto an "Arduino on a Breadboard" circuit on each module.  Eventually, each module will have a USB jack for directly programming the ATMega.
 <br /><br />
-Here are some photos of the three currently existing Arduino-based Crudblocks modules.
+Here are some photos of the currently existing Arduino-based Crudblocks modules.
 
 <img src="http://www.crudlabs.org/images/wiki/8step.jpg">
 <br />_8 step sequencer module_<br /><br />
