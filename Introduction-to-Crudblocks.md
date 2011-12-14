@@ -14,6 +14,8 @@ Here are some photos of the currently existing Arduino-based Crudblocks modules.
 <br />_8 step sequencer module_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/solenoid.jpg">
 <br />_solenoid drum module_<br /><br />
+<img src="http://www.crudlabs.org/images/wiki/double_solenoid.jpg">
+<br />_double solenoid "drum roll" drum module_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/sevenseg.jpg">
 <br />_4x7 segment display + rotary encoder controller module_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/power.jpg">
