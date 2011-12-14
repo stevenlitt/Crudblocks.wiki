@@ -20,6 +20,11 @@ Here are some photos of the currently existing Arduino-based Crudblocks modules.
 <br />_4x7 segment display + rotary encoder controller module_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/power.jpg">
 <br />_power module_<br /><br />
+<img src="http://www.crudlabs.org/images/wiki/system.jpg">
+<br />_a simple example of what a series of connected modules can look like:<br />
+three 8 step modules creating a 24 step sequence<br />
+one controller module setting tempo and current channel<br />
+three solenoid modules and one double solenoid module_<br /><br />
 ...
 <br /><br />
 Several new modules, including some new and unique solenoid drums and electromechanical noisemakers, will be coming in the first half of 2012.
