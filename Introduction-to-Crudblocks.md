@@ -21,14 +21,19 @@ Here are some photos of the currently existing Arduino-based Crudblocks modules.
 <img src="http://www.crudlabs.org/images/wiki/power.jpg">
 <br />_power module_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/system.jpg">
-<br />_a simple example of what a series of connected modules can look like:<br />
+<br />_one example of what a series of connected modules can look like:<br />
 three 8 step modules creating a 24 step sequence<br />
 one controller module setting tempo and current channel<br />
 three solenoid modules and one double solenoid module_<br /><br />
 ...
 <br /><br />
-Several new modules, including some new and unique solenoid drums and electromechanical noisemakers, will be coming in the first half of 2012.
+More new modules will be coming in the first half of 2012:
+<br /><br />**MIDI Translator module**, with proper MIDI spec optoisolated MIDI-IN, -OUT, and -THRU so an arrangement of Crudblocks modules can be controlled as a single MIDI instrument from other hardware and software,
+<br />**Memory module**, consisting of an EEPROM non-volatile memory chip, a rotary encoder knob, and a 7 segment display, allowing a user to save and load preset patterns into the sequencer modules, and
+<br />**more new and unique solenoid drums and electromechanical noisemakers**
 <br /><br />
-Printed circuit boards for all modules, and the Eagle files used to create them, will also be posted here in the first half of 2012.
+Prototype PCBs are being ordered through <a href="http://dorkbotpdx.org/wiki/pcb_order">Dorkbot PDX</a>.  The first round is being sent out January 2, 2012 with a two week turnaround time.  Pics will be posted here when they arrive, and as things progress.
+<br /><br />
+Designs for simple laser cut enclosures will be posted as they become available.  Likely January or February 2012.  These will be ordered from <a href="http://www.ponoko.com">Ponoko</a>.
 <br /><br />
 If you have any comments or questions please get in touch at **lab@crudlabs.org**.
