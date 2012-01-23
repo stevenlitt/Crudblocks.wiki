@@ -28,11 +28,11 @@ three solenoid modules and one double solenoid module_<br /><br />
 ...
 <br /><br />
 More new modules will be coming in the first half of 2012:
-<br /><br />**MIDI Translator module**, with proper MIDI spec optoisolated MIDI-IN, -OUT, and -THRU so an arrangement of Crudblocks modules can be controlled as a single MIDI instrument from other hardware and software,
+<br /><br />**MIDI Translator module**, with proper MIDI spec optoisolated MIDI-IN, -OUT, and -THRU so an arrangement of Crudblocks modules can be controlled as a single MIDI instrument from other hardware and software, _[UPDATE 1/22/12: prototype done, pics coming soon]_
 <br />**Memory module**, consisting of an EEPROM non-volatile memory chip, a rotary encoder knob, and a 7 segment display, allowing a user to save and load preset patterns into the sequencer modules, and
 <br />**more new and unique solenoid drums and electromechanical noisemakers**
 <br /><br />
-Prototype PCBs are being ordered through <a href="http://dorkbotpdx.org/wiki/pcb_order">Dorkbot PDX</a>.  The first round was sent out January 2, 2012 with a two week turnaround time.  Pics will be posted here when they arrive, and as things progress.
+Prototype PCBs are being ordered through <a href="http://dorkbotpdx.org/wiki/pcb_order">Dorkbot PDX</a>.  The first round was sent out January 2, 2012 with a two week turnaround time.  Pics will be posted here when they arrive, and as things progress. _[UPDATE 1/22/12: pcbs arrived, pics coming soon]_
 <br /><br />
 Designs for simple laser cut enclosures will be posted as they become available.  Likely January or February 2012.  These will be ordered from <a href="http://www.ponoko.com">Ponoko</a>.
 <br /><br />
