@@ -31,11 +31,13 @@ three solenoid modules and one double solenoid module_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/midi_mpc.jpg">
 <br />_midi translator module_<br />
 _reads in midi and translates it into crudblocks protocol_<br />
+<img src="http://www.crudlabs.org/images/wiki/sd_memory.jpg">
+<br />_sd card memory module_<br />
+_capable of saving and loading patterns and other useful data to a microSD card_<br />
 <br />
 ...
 <br /><br />
 More new modules will be coming in the first half of 2012:
-<br /><br />**Memory module**, consisting of an EEPROM non-volatile memory chip, a rotary encoder knob, and a 7 segment display, allowing a user to save and load preset patterns into the sequencer modules, and
 <br />**more new and unique solenoid drums and electromechanical noisemakers**
 <br /><br />
 Prototype PCBs are being ordered through <a href="http://dorkbotpdx.org/wiki/pcb_order">Dorkbot PDX</a>.
