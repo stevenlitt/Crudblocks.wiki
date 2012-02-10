@@ -40,8 +40,5 @@ _capable of saving and loading patterns and other useful data to a microSD card_
 <br /><br />
 More new modules will be coming in the first half of 2012:
 <br />**more new and unique solenoid drums and electromechanical noisemakers**
-<br /><br />
-Prototype PCBs are being ordered through <a href="http://dorkbotpdx.org/wiki/pcb_order">Dorkbot PDX</a>.
-Designs for simple laser cut enclosures will be posted as they become available.  Likely January or February 2012.  These will probably be ordered from <a href="http://www.ponoko.com">Ponoko</a>.
-<br /><br />
+<br />
 If you have any comments or questions please get in touch at **lab@crudlabs.org**.
