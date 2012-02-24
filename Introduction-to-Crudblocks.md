@@ -32,9 +32,16 @@ Here are some photos of the currently existing Arduino-based Crudblocks modules.
 three 8 step modules creating a 24 step sequence<br />
 one controller module setting tempo and current channel<br />
 three solenoid modules and one double solenoid module_<br /><br />
+<img src="http://www.crudlabs.org/images/wiki/pcb_system.jpg">
+<br />_another example of what a series of connected modules can look like:<br />
+three 8 step modules creating a 24 step sequence<br />
+one controller module setting tempo and current channel<br />
+one sd card module for saving and loading patterns<br />
+small magnets were glued to the bottom edges of all pcbs so they all neatly snap together_<br />
+_(solenoids not pictured)_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/midi_mpc.jpg">
 <br />_midi translator module_<br />
-_reads in midi and translates it into crudblocks protocol_<br />
+_reads in midi and translates it into crudblocks protocol_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/sd_memory.jpg">
 <img src="http://www.crudlabs.org/images/wiki/pcb_sd_memory.jpg">
 <br />_sd card memory module_<br />
