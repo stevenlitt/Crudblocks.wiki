@@ -49,7 +49,5 @@ _capable of saving and loading patterns and other useful data to a microSD card_
 <br />
 ...
 <br /><br />
-More new modules will be coming in the first half of 2012:
-<br />**more new and unique solenoid drums and electromechanical noisemakers**
-<br /><br />
+Here's a video: [http://vimeo.com/37417159](http://vimeo.com/37417159)<br /><br />
 If you have any comments or questions please get in touch at **lab@crudlabs.org**.
