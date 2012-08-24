@@ -1,4 +1,3 @@
-Welcome!
 
 **Crudblocks** is the exciting new project from **Crudlabs**.
 
