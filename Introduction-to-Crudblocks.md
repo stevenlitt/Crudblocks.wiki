@@ -1,4 +1,3 @@
-
 **Crudblocks** is the exciting new project from **Crudlabs**.
 
 Crudblocks is a **MODULAR ROBOTIC DRUM SEQUENCING SYSTEM**.  It is currently based around of three types of modules: sequencer modules, solenoid drum modules, and control modules.  By daisy chaining a number of modules, it can create a sequence of any length, can make use of an endless number of robotic drums to sequence, and can add enough "controls" (knobs, switches, rotary encoders, etc) to control lots of parameters for the sequencers (tempo, swing, etc) and the drums (pwm, attack/decay, etc).
@@ -48,5 +47,6 @@ _capable of saving and loading patterns and other useful data to a microSD card_
 <br />
 ...
 <br /><br />
-Here's a video: [http://vimeo.com/37417159](http://vimeo.com/37417159)<br /><br />
+Here's a video of the modules above in action: [http://vimeo.com/37417159](http://vimeo.com/37417159)<br /><br />
+Here's a video of another Crudblocks based system used for a public art installation (at the Switched-On Garden at Bartram's Garden in Philadelphia, PA): [http://vimeo.com/55242078](http://vimeo.com/55242078)<br /><br />
 If you have any comments or questions please get in touch at **lab@crudlabs.org**.
