@@ -6,7 +6,7 @@ Each module has one input jack, and one output jack, and the modules are connect
 
 The brains of the various modules are Arduino based.  As in, each uses one ATMega328 chip, programmed on a normal Arduino board, then pulled off and stuck onto an "Arduino on a Breadboard" circuit on each module.  Eventually, each module will have a USB jack for directly programming the ATMega.
 <br /><br />
-The protocol used to communicate between the modules is called "Steve's Awesome Protocol", or SAP.  There is currently no online documentation of SAP outside of what one can gather from looking at the code files presented herein.  But from the reasonably short and self-documenting Arduino code in this repo the basic workings of SAP are self explanatory.
+The protocol used to communicate between the modules is called "Steve's Awesome Protocol", or SAP.  There is currently no online documentation of SAP outside of what one can gather from looking at the code files presented herein.  But from the reasonably short and self-documenting Arduino code in this repo, the basic workings of SAP should be self explanatory to most coders.
 <br /><br />
 Here are some photos of the currently existing Arduino-based Crudblocks modules.
 
