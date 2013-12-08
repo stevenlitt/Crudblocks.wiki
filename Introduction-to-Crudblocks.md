@@ -8,9 +8,13 @@ The brains of the various modules are Arduino based.  As in, each uses one ATMeg
 <br /><br />
 The protocol used to communicate between the modules is called "Steve's Awesome Protocol", or SAP.  There is currently no online documentation of SAP other than the code files presented herein.  From the reasonably short and self-documenting Arduino code in this repo, the basic workings of SAP should be self explanatory to most coders.
 <br /><br />
+...
+<br /><br />
 Here's a video of the modules above in action: [http://vimeo.com/37417159](http://vimeo.com/37417159)<br /><br />
 Here's a video of another Crudblocks based system used for a public art installation (at the Switched-On Garden at Bartram's Garden in Philadelphia, PA): [http://vimeo.com/55242078](http://vimeo.com/55242078)<br /><br />
 If you have any comments or questions please get in touch at **lab@crudlabs.org**.
+<br /><br />
+...
 <br /><br />
 Here are some photos of the currently existing Arduino-based Crudblocks modules.
 
