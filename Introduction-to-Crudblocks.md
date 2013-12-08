@@ -52,7 +52,7 @@ _reads in midi and translates it into crudblocks protocol_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/sd_memory.jpg">
 <img src="http://www.crudlabs.org/images/wiki/pcb_sd_memory.jpg">
 <br />_sd card memory module_<br />
-_capable of saving and loading patterns and other useful data to a microSD card_<br />
+_capable of saving and loading patterns and other useful data to a microSD card_
 <br /><br />
 ...
 <br /><br />
