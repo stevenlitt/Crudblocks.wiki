@@ -11,8 +11,7 @@ The protocol used to communicate between the modules is called "Steve's Awesome 
 ...
 <br /><br />
 Here's a video of the modules above in action: [http://vimeo.com/37417159](http://vimeo.com/37417159)<br /><br />
-Here's a video of another Crudblocks based system used for a public art installation (at the Switched-On Garden at Bartram's Garden in Philadelphia, PA): [http://vimeo.com/55242078](http://vimeo.com/55242078)<br /><br />
-If you have any comments or questions please get in touch at **lab@crudlabs.org**.
+Here's a video of another Crudblocks based system used for a public art installation (at the Switched-On Garden at Bartram's Garden in Philadelphia, PA): [http://vimeo.com/55242078](http://vimeo.com/55242078)
 <br /><br />
 ...
 <br /><br />
@@ -54,3 +53,7 @@ _reads in midi and translates it into crudblocks protocol_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/pcb_sd_memory.jpg">
 <br />_sd card memory module_<br />
 _capable of saving and loading patterns and other useful data to a microSD card_<br />
+<br /><br />
+...
+<br /><br />
+If you have any comments or questions please get in touch at **lab@crudlabs.org**.
