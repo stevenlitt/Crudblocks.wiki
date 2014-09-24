@@ -23,7 +23,7 @@ Here are some photos of the currently existing Arduino-based Crudblocks modules.
 <img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/solenoid.jpg">
 <img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/pcb_solenoid.jpg">
 <br />_solenoid drum modules_<br /><br />
-<img src="http://www.crudlabs.org/images/wiki/solenoid_gourd.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/solenoid_gourd.jpg">
 <br />_solenoid drum module strapped to a giant gourd with custom 3d printed loop for velcro harness_<br /><br />
 <img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/solenoid_suitcase.jpg">
 <br />_solenoid drum module strapped to a flight case with custom 3d printed loop for velcro harness_<br /><br />
