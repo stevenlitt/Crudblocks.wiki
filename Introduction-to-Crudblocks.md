@@ -17,40 +17,40 @@ Here's a video of another Crudblocks based system used for a public art installa
 <br /><br />
 Here are some photos of the currently existing Arduino-based Crudblocks modules.
 
-<img src="http://www.crudlabs.org/images/wiki/8step.jpg">
-<img src="http://www.crudlabs.org/images/wiki/pcb_8step.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/8step.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/pcb_8step.jpg">
 <br />_8 step sequencer modules_<br /><br />
-<img src="http://www.crudlabs.org/images/wiki/solenoid.jpg">
-<img src="http://www.crudlabs.org/images/wiki/pcb_solenoid.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/solenoid.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/pcb_solenoid.jpg">
 <br />_solenoid drum modules_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/solenoid_gourd.jpg">
 <br />_solenoid drum module strapped to a giant gourd with custom 3d printed loop for velcro harness_<br /><br />
 <img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/solenoid_suitcase.jpg">
 <br />_solenoid drum module strapped to a flight case with custom 3d printed loop for velcro harness_<br /><br />
-<img src="http://www.crudlabs.org/images/wiki/double_solenoid.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/double_solenoid.jpg">
 <br />_double solenoid "drum roll" drum module_<br /><br />
-<img src="http://www.crudlabs.org/images/wiki/sevenseg.jpg">
-<img src="http://www.crudlabs.org/images/wiki/pcb_sevenseg.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/sevenseg.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/pcb_sevenseg.jpg">
 <br />_4x7 segment display + rotary encoder controller modules_<br /><br />
 <img src="http://www.crudlabs.org/images/wiki/power.jpg">
 <br />_power module_<br /><br />
-<img src="http://www.crudlabs.org/images/wiki/system.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/system.jpg">
 <br />_one example of what a series of connected modules can look like:<br />
 three 8 step modules creating a 24 step sequence<br />
 one controller module setting tempo and current channel<br />
 three solenoid modules and one double solenoid module_<br /><br />
-<img src="http://www.crudlabs.org/images/wiki/pcb_system.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/pcb_system.jpg">
 <br />_another example of what a series of connected modules can look like:<br />
 three 8 step modules creating a 24 step sequence<br />
 one controller module setting tempo and current channel<br />
 one sd card module for saving and loading patterns<br />
 small magnets were glued to the bottom edges of all pcbs so they all neatly snap together_<br />
 _(solenoids not pictured)_<br /><br />
-<img src="http://www.crudlabs.org/images/wiki/midi_mpc.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/midi_mpc.jpg">
 <br />_midi translator module_<br />
 _reads in midi and translates it into crudblocks protocol_<br /><br />
-<img src="http://www.crudlabs.org/images/wiki/sd_memory.jpg">
-<img src="http://www.crudlabs.org/images/wiki/pcb_sd_memory.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/sd_memory.jpg">
+<img src="http://www.crudlabs.org/_oldstuff/_old_site/images/wiki/pcb_sd_memory.jpg">
 <br />_sd card memory module_<br />
 _capable of saving and loading patterns and other useful data to a microSD card_
 <br /><br />
